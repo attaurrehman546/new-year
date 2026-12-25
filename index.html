@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Purple Baby 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SECTION 1: WELCOME -->
+    <section id="welcome" class="section">
+        <div class="card">
+            <h1>Hello, my purple baby 💜</h1>
+            <p>I made a little something for you.</p>
+            <button id="startBtn">Open your little surprise ✨</button>
+        </div>
+    </section>
+
+
+    <!-- SECTION 2: MEMORIES -->
+    <section id="memories" class="section hidden">
+        <div class="card">
+            <h1>Our Little Memories 💜</h1>
+            <p>Every little moment deserves a place here.</p>
+
+            <!-- We'll add memory cards here -->
+
+            <button id="quizBtn">Continue to the quiz 💌</button>
+        </div>
+    </section>
+
+
+    <!-- SECTION 3: QUIZ -->
+    <section id="quiz" class="section hidden">
+        <div class="card">
+            <h1>How Well Do You Know Us? 💌</h1>
+            <p>Let's see how much you remember.</p>
+
+            <form id="quizForm">
+
+                <!-- QUESTION 1 -->
+                <div class="question">
+                    <h3>1. When did we become official?</h3>
+
+                    <label>
+                        <input type="radio" name="official_date" value="November 8" required>
+                        November 8
+                    </label>
+
+                    <label>
+                        <input type="radio" name="official_date" value="November 9">
+                        November 9
+                    </label>
+
+                    <label>
+                        <input type="radio" name="official_date" value="November 11">
+                        November 11
+                    </label>
+                </div>
+
+
+                <!-- QUESTION 2 -->
+                <div class="question">
+                    <h3>2. Who's more annoying?</h3>
+
+                    <label>
+                        <input type="radio" name="annoying" value="Atta" required>
+                        Atta
+                    </label>
+
+                    <label>
+                        <input type="radio" name="annoying" value="Hafsa">
+                        Hafsa
+                    </label>
+
+                    <label>
+                        <input type="radio" name="annoying" value="Both">
+                        Both
+                    </label>
+                </div>
+
+
+                <!-- QUESTION 3 -->
+                <div class="question">
+                    <h3>3. Who would sleep through our babies crying late at night?</h3>
+
+                    <label>
+                        <input type="radio" name="sleeping" value="Atta" required>
+                        Atta
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sleeping" value="Hafsa">
+                        Hafsa
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sleeping" value="Both pretending to be asleep">
+                        Both pretending to be asleep
+                    </label>
+                </div>
+
+
+                <!-- QUESTION 4 -->
+                <div class="question">
+                    <h3>4. Who is more likely to buy cute but weird outfits?</h3>
+
+                    <label>
+                        <input type="radio" name="outfits" value="Atta" required>
+                        Atta
+                    </label>
+
+                    <label>
+                        <input type="radio" name="outfits" value="Hafsa">
+                        Hafsa
+                    </label>
+
+                    <label>
+                        <input type="radio" name="outfits" value="Both, but we hide our orders">
+                        Both, but we hide our orders
+                    </label>
+                </div>
+
+
+                <!-- QUESTION 5 -->
+                <div class="question">
+                    <h3>5. Which memory of us would you relive?</h3>
+
+                    <textarea
+                        name="memory_to_relive"
+                        placeholder="Tell me about that one memory..."
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+
+                <button type="submit" id="submitBtn">
+                    Send my answers 💜
+                </button>
+
+            </form>
+
+            <!-- Shown after successful submission -->
+            <div id="thankYou" class="hidden">
+                <h2>Answers received! 💜</h2>
+                <p>Your little answers have been sent. Thank you!</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
